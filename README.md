@@ -1,2 +1,9 @@
 # DSA---CPP
 My Data Structures and Algorithms practice with C++ and LeetCode solutions.
+## LeetCode Problems
+
+| Problem | Topic | Solution |
+
+| Two Sum (LC 1) | Array | [Solution](01_Two_Sum.cpp) |
+| Best Time to Buy and Sell Stock (LC 121) | Array | [Solution](121_Best_Time_to_Buy_and_Sell_Stock.cpp) |
+| Maximum Subarray (LC 53) | Kadane's Algorithm | Coming Soon |
