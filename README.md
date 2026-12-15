@@ -9,6 +9,8 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
  Maximum Subarray (LC 53) | Kadane's Algorithm | [Solution](053_Maximum_Subarray.cpp) |
  Contains Duplicate (LC 217) | Array | [Solution](217_Contains_Duplicate.cpp) |
  Product of Array Except Self (LC 238) | Array | [Solution](238_Product_of_Array_Except_Self.cpp) |
-| Concatenation of Array (LC 1929) | Array | [Solution](Arrays/1929_Concatenation_of_Array.cpp) |
+| Concatenation of Array (LC 1929) | Array | [Solution]
+(Arrays/1929_Concatenation_of_Array.cpp) |
  Running Sum of 1D Array (LC 1480) | Array | [Solution](Arrays/1480_Running_Sum_of_1D_Array.cpp
 | Move Zeroes (LC 283) | Two Pointers | [Solution](Arrays/283_Move_Zeroes.cpp) |
+| Remove Duplicates from Sorted Array (LC 26) | Two Pointers | [Solution](Arrays/26_Remove_Duplicates_from_Sorted_Array.cpp) |
