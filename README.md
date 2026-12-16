@@ -12,5 +12,6 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
 | Concatenation of Array (LC 1929) | Array | [Solution]
 (Arrays/1929_Concatenation_of_Array.cpp) |
  Running Sum of 1D Array (LC 1480) | Array | [Solution](Arrays/1480_Running_Sum_of_1D_Array.cpp
-| Move Zeroes (LC 283) | Two Pointers | [Solution](Arrays/283_Move_Zeroes.cpp) |
-| Remove Duplicates from Sorted Array (LC 26) | Two Pointers | [Solution](Arrays/26_Remove_Duplicates_from_Sorted_Array.cpp) |
+ Move Zeroes (LC 283) | Two Pointers | [Solution](Arrays/283_Move_Zeroes.cpp) |
+ Remove Duplicates from Sorted Array (LC 26) | Two Pointers | [Solution](Arrays/26_Remove_Duplicates_from_Sorted_Array.cpp) |
+ Missing Number | Array | [Solution](Arrays/268_Missing_Number.cpp) |
