@@ -16,3 +16,4 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
  Remove Duplicates from Sorted Array (LC 26) | Two Pointers | [Solution](Arrays/26_Remove_Duplicates_from_Sorted_Array.cpp) |
  Missing Number | Array | [Solution](Arrays/268_Missing_Number.cpp) |
  Remove Element | Two Pointers | [Solution](Arrays/27_Remove_Element.cpp) |
+ Single Number | Bit Manipulation | [Solution](Arrays/136_Single_Number.cpp) |
