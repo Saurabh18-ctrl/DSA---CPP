@@ -17,3 +17,4 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
  Missing Number | Array | [Solution](Arrays/268_Missing_Number.cpp) |
  Remove Element | Two Pointers | [Solution](Arrays/27_Remove_Element.cpp) |
  Single Number | Bit Manipulation | [Solution](Arrays/136_Single_Number.cpp) |
+ Majority Element | Boyer-Moore Voting | [Solution](Arrays/169_Majority_Element.cpp) |
