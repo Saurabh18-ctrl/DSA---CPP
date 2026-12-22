@@ -19,3 +19,4 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
  Single Number | Bit Manipulation | [Solution](Arrays/136_Single_Number.cpp) |
  Majority Element | Boyer-Moore Voting | [Solution](Arrays/169_Majority_Element.cpp) |
  Squares of a Sorted Array | Array | [Solution](Arrays/977_Squares_of_a_Sorted_Array.cpp) |
+ Find Pivot Index | Prefix Sum | [Solution](Arrays/724_Find_Pivot_Index.cpp) |
