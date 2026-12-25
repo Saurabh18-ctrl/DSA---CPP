@@ -22,3 +22,4 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
  Find Pivot Index | Prefix Sum | [Solution](Arrays/724_Find_Pivot_Index.cpp) |
  Find Numbers with Even Number of Digits | Array + Number Logic | [Solution](Arrays/1295_Find_Numbers_with_Even_Number_of_Digits.cpp) |
 Richest Customer Wealth | 2D Array | [Solution](Arrays/1672_Richest_Customer_Wealth.cpp) |
+| Matrix Diagonal Sum | 2D Array | [Solution](Arrays/1572_Matrix_Diagonal_Sum.cpp) |
