@@ -24,3 +24,4 @@ My Data Structures and Algorithms practice with C++ and LeetCode solutions.
 Richest Customer Wealth | 2D Array | [Solution](Arrays/1672_Richest_Customer_Wealth.cpp) |
 | Matrix Diagonal Sum | 2D Array | [Solution](Arrays/1572_Matrix_Diagonal_Sum.cpp) |
  Container With Most Water | Two Pointers | [Solution](Arrays/11_Container_With_Most_Water.cpp) |
+ 3Sum | Sorting + Two Pointers | [Solution](Arrays/15_3Sum.cpp) |
