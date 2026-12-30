@@ -27,3 +27,4 @@ Richest Customer Wealth | 2D Array | [Solution](Arrays/1672_Richest_Customer_Wea
  3Sum | Sorting + Two Pointers | [Solution](Arrays/15_3Sum.cpp) |
  Sort Colors | Counting Sort | [Solution](Arrays/75_Sort_Colors.cpp) |
 66. Plus One | Array | [Solution](Arrays/066_Plus_One.cpp) |
+ 704. Binary Search | Binary Search | [Solution](Arrays/704_Binary_Search.cpp) |
