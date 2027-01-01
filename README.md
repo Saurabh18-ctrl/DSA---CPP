@@ -29,3 +29,4 @@ Richest Customer Wealth | 2D Array | [Solution](Arrays/1672_Richest_Customer_Wea
 66. Plus One | Array | [Solution](Arrays/066_Plus_One.cpp) |
  704. Binary Search | Binary Search | [Solution](Arrays/704_Binary_Search.cpp) |
  42. Trapping Rain Water | Prefix/Suffix Maximum | [Solution](Arrays/42_Trapping_Rain_Water.cpp) |
+ 153. Find Minimum in Rotated Sorted Array | Binary Search | [Solution](Arrays/153_Find_Minimum_in_Rotated_Sorted_Array.cpp) |
